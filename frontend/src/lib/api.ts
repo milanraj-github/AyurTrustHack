@@ -9,7 +9,7 @@ import { getFirebaseAuth } from "@/lib/firebase";
 const resolveApiBase = (): string => {
   const raw = import.meta.env.VITE_API_BASE_URL?.trim();
   const isDev = import.meta.env.DEV;
-  const hostedBackend = "https://hack-dominators.onrender.com";
+  const hostedBackend = "https://ayurtrusthack.onrender.com";
   if (isDev) {
     if (raw) return raw.replace(/\/+$/, "");
     return "/api";
